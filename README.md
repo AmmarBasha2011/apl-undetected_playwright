@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة undetected_playwright للغة APL
 
 مكتبة undetected_playwright للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `undetected_playwright`.
